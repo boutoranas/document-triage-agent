@@ -1,0 +1,144 @@
+* {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	font-family: sans-serif;
+}
+
+.app-wrapper {
+	display: flex;
+	height: 100vh;
+}
+
+/* Sidebar Styling */
+.sidebar {
+	width: 300px;
+	background-color: #f4f4f9;
+	border-right: 1px solid #ddd;
+	display: flex;
+	flex-direction: column;
+	padding: 20px;
+}
+
+.filters {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-top: 16px;
+}
+
+.filters select {
+	padding: 6px 10px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	font-size: 0.85rem;
+	background: white;
+}
+
+.filters button {
+	padding: 7px 12px;
+	font-size: 0.85rem;
+}
+
+.history-list {
+	overflow-y: auto;
+	margin-top: 16px;
+}
+
+.history-item {
+	background: white;
+	padding: 10px;
+	border-radius: 5px;
+	margin-bottom: 10px;
+	border: 1px solid #eee;
+	font-size: 0.9rem;
+	cursor: pointer;
+	transition: border-color 0.15s, background 0.15s;
+}
+
+.history-item:hover {
+	background: #f0f4ff;
+	border-color: #007bff;
+}
+
+.history-item.active {
+	background: #e8f0fe;
+	border-color: #007bff;
+	border-left: 3px solid #007bff;
+}
+
+.history-item .date {
+	color: #888;
+	font-size: 0.8rem;
+}
+
+.history-item.needs-review {
+	border-left: 3px solid #e74c3c;
+}
+
+.review-badge {
+	display: inline-block;
+	background: #fdecea;
+	color: #e74c3c;
+	font-size: 0.72rem;
+	padding: 2px 6px;
+	border-radius: 4px;
+	margin-bottom: 4px;
+}
+
+/* Main Content Styling */
+.main-content {
+	flex: 1;
+	padding: 40px;
+	background-color: #fff;
+	overflow-y: auto;
+}
+
+textarea {
+	width: 100%;
+	height: 150px;
+	padding: 15px;
+	margin-bottom: 20px;
+	border: 1px solid #ccc;
+	border-radius: 8px;
+	resize: none;
+}
+
+button {
+	padding: 12px 24px;
+	background-color: #007bff;
+	color: white;
+	border: none;
+	border-radius: 5px;
+	cursor: pointer;
+}
+
+button:disabled {
+	background-color: #ccc;
+}
+
+.result-section {
+	margin-top: 30px;
+	padding: 20px;
+	background: #f8f9fa;
+	border-radius: 8px;
+}
+
+.result-message {
+	font-size: 0.85rem;
+	color: #555;
+	margin-bottom: 12px;
+	padding-bottom: 10px;
+	border-bottom: 1px solid #ddd;
+	white-space: pre-wrap;
+}
+
+.hidden {
+	display: none;
+}
+
+.error-msg {
+	color: #c0392b;
+	font-size: 0.85rem;
+	margin-top: 10px;
+}
